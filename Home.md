@@ -1,0 +1,1 @@
+Welcome to my weather forecast app wiki
